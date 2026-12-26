@@ -1,3 +1,68 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# KJNodes for ComfyUI: Resize, Masks, Set and Get Nodes
+
+**Kijai's utility nodes for ComfyUI: image resize, batch and mask tools, Set and Get nodes for tidy graphs, and model optimization helpers.**
+
+<a href="https://www.patreon.com/posts/105023709"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="ComfyUI Auto Installer: 1-Click Windows, Linux &amp; Cloud With Presets"></a>
+<a href="https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=SkXrYezeEDc"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [kijai/ComfyUI-KJNodes](https://github.com/kijai/ComfyUI-KJNodes)
+
+ComfyUI-KJNodes is a large utility pack by kijai. People install it for Image Resize, the Set and Get nodes that replace long wires, mask and image batch tools, and nodes that switch attention or compile a model.
+
+The SECourses presets for LTX 2.3, LTX 2.5 and FLUX 2 use these nodes. The ComfyUI installer from Patreon adds the pack straight from the original repository, and this fork is a copy of it.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=SkXrYezeEDc"><img src="https://img.youtube.com/vi/SkXrYezeEDc/maxresdefault.jpg" width="100%" alt="Audio to Video With LTX 2: Make One Image Sing Any Song in ComfyUI (45-Second Demo)"></a><br><a href="https://www.youtube.com/watch?v=SkXrYezeEDc"><b>Audio to Video With LTX 2: Make One Image Sing Any Song in ComfyUI (45-Second Demo)</b></a><br><a href="https://furkangozukara.com/videos/make-any-image-sing-or-talk-45-second-lip-sync-videos-with-ltx-2/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><img src="https://img.youtube.com/vi/nxsCBTcCVp4/maxresdefault.jpg" width="100%" alt="Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows"></a><br><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><b>Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows</b></a><br><a href="https://furkangozukara.com/videos/comfyui-for-beginners-install-it-then-create-and-edit-ai-images-with/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/): ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models.
+- [LTX-2.5 in ComfyUI: Setup, VRAM, Speed, Audio and Low-VRAM Runs](https://furkangozukara.com/guides/ltx-2-5-comfyui-local-video-guide/): LTX-2.5 in ComfyUI: files, setup, enhancer trap, audio to video. RTX 5090: 5 s 1280x704 clip in 40 to 56 s, 23 to 24 s with a new seed; low-VRAM runs.
+- [ComfyUI: 1-Click Installer, Presets and Tutorials](https://furkangozukara.com/topics/comfyui/): Our maintained ComfyUI auto installer (Windows, Linux, RunPod, Massed Compute, SimplePod) with Sage Attention, Triton and ready presets, plus every ComfyUI tutorial, update log and preset release.
+
+## 🧩 Related SECourses apps and posts
+
+- **[ComfyUI Latest Updates: New Models, Presets and Improvements](https://www.patreon.com/posts/173170104)**: ComfyUI update log with the latest four releases; V144 adds ten presets for Fibo 2.0, MOSS Image Edit and FastH3 Omni, for 106 ready presets in total. ([guide](https://furkangozukara.com/apps/comfyui-latest-updates-new-models-presets-and-improvements/))
+- **[ComfyUI Install & FLUX 3 Klein: The Complete Beginner Tutorial](https://www.patreon.com/posts/172760666)**: ComfyUI beginner tutorial: install on Windows and learn FLUX 3 Klein with 16 core examples, precise image edits, RTX 5090 tests and launcher tuning. ([guide](https://furkangozukara.com/apps/comfyui-install-flux-3-klein-the-complete-beginner-tutorial/))
+
+## ❓ Questions and answers
+
+**How do I install KJNodes?**
+
+The [SECourses ComfyUI installer](https://www.patreon.com/posts/105023709) sets it up with the other nodes its presets need.
+
+**What are the Set and Get nodes for?**
+
+A Set node stores a value under a name and a Get node reads it somewhere else in the graph, so you need fewer wires.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 
 # KJNodes for ComfyUI
 
